@@ -1,0 +1,32 @@
+export const mockDreams = [
+  {
+    id: "1",
+    title: "Uçan Bahçe",
+    content: "Rüyamda gökyüzünde süzülen devasa bir bahçe vardı. İçinde rengarenk çiçekler ve ağaçlar bulunuyordu. Ben de bu bahçede yürüyordum ve her adımımda hafifçe havaya yükseliyordum. Etrafımda kuşlar şarkı söylüyordu.",
+    category: "Macera",
+    createdAt: new Date(Date.now() - 86400000).toISOString(),
+    interpretation: "Bu rüya, özgürlük arayışınızı ve hayatınızdaki kısıtlamalardan kurtulma isteğinizi yansıtıyor. Uçan bahçe, hem doğayla bağlantınızı hem de ruhsal yükselişinizi simgeliyor.",
+    symbols: ["Bahçe", "Gökyüzü", "Çiçekler", "Kuşlar"],
+    emotions: ["Özgürlük", "Huzur", "Merak"],
+  },
+  {
+    id: "2",
+    title: "Denizaltı Şehri",
+    content: "Okyanusun derinliklerinde kristalden yapılmış bir şehir keşfettim. Şehrin sakinleri balık-insan melezleriydi ve benimle telepatik olarak iletişim kuruyorlardı. Bana kayıp bir hazineden bahsettiler.",
+    category: "Macera",
+    createdAt: new Date(Date.now() - 172800000).toISOString(),
+    interpretation: "Bilinçaltınızın derinliklerini keşfetme isteğinizi gösteriyor. Gizli yeteneklerinizi ve potansiyelinizi ortaya çıkarma zamanı.",
+    symbols: ["Deniz", "Kristal", "Hazine"],
+    emotions: ["Merak", "Heyecan", "Gizemlilik"],
+  },
+  {
+    id: "3",
+    title: "Aile Sofrası",
+    content: "Çocukluğumdaki evde büyük bir aile sofrası kurulmuştu. Uzun zamandır görmediğim akrabalarım ve rahmetli dedem de oradaydı. Herkes gülüyordu ve ben çok mutluydum.",
+    category: "Aile",
+    createdAt: new Date(Date.now() - 259200000).toISOString(),
+    interpretation: "Aile bağlarınızın güçlü olduğunu ve geçmişle barışık olduğunuzu gösteriyor. Sevdiklerinizle daha fazla zaman geçirme ihtiyacınız olabilir.",
+    symbols: ["Ev", "Sofra", "Aile"],
+    emotions: ["Mutluluk", "Nostalji", "Huzur"],
+  },
+];
